@@ -1,95 +1,106 @@
 /* ==========================================================================
    SMASH & GRAB BURGERS — BRAND THEME & VISUAL FLARE (theme.css)
-   Palette: Retro Diner Off-White (#f8f6f2), Warm Khaki Hero (#ede9e0),
-            Griddle Red-Orange (#e63917) & Cheddar Gold (#d97706)
+   Palette: Late-Night Smash-Grill Black (#121212), Deep Charcoal (#16161a),
+            Griddle Red-Orange (#e63917) & Cheddar Gold (#f59e0b)
    ========================================================================== */
 :root {
   --font-display: 'Oswald', sans-serif;
   --font-body: 'DM Sans', sans-serif;
 
   /* Raw Palette Reference Tokens */
-  --offwhite-100: #f8f6f2;
-  --offwhite-200: #ede9e0;
-  --white-100: #ffffff;
-  --flame-100: #e63917;
-  --flame-200: #c72d0f;
-  --cheddar-100: #f59e0b;
-  --cheddar-200: #d97706;
-  --iron-100: #141416;
-  --iron-200: #4a4a52;
-  --iron-300: #0e0e11;
+  --grill-black-100: #0c0c0e;
+  --grill-black-200: #070709;
+  --burger-matte: #121212;
+  --charcoal-100: #16161a;
+  --charcoal-200: #1f1f24;
+  --griddle-red-100: #e63917;
+  --griddle-red-200: #c82d0f;
+  --cheddar-gold-100: #f59e0b;
+  --cheddar-gold-200: #fbbf24;
+  --bun-cream-100: #f8fafc;
+  --ash-silver-100: #b8bec9;
+  --ash-silver-200: #dde2eb;
 
   /* Core Architecture Semantic Tokens */
-  --brand-primary: var(--flame-100);
-  --brand-primary-hover: var(--flame-200);
-  --brand-secondary: var(--cheddar-100);
+  --brand-primary: var(--griddle-red-100);
+  --brand-primary-hover: var(--griddle-red-200);
+  --brand-secondary: var(--cheddar-gold-100);
   --text-on-brand: #ffffff;
 
-  --bg-page: var(--offwhite-100);
-  --bg-header: rgba(248, 246, 242, 0.95);
-  --bg-hero: var(--offwhite-200);
-  --bg-surface: var(--white-100);
-  --bg-surface-alt: var(--offwhite-200);
-  --bg-footer: var(--iron-300);
+  --bg-page: var(--grill-black-100);
+  --bg-header: rgba(12, 12, 14, 0.95);
+  --bg-hero: var(--burger-matte);
+  --bg-surface: var(--charcoal-100);
+  --bg-surface-alt: var(--charcoal-200);
+  --bg-footer: var(--grill-black-200);
 
-  --text-main: var(--iron-100);
-  --text-muted: var(--iron-200);
-  --text-footer: var(--offwhite-100);
+  --text-main: var(--bun-cream-100);
+  --text-muted: var(--ash-silver-100);
+  --text-footer: var(--ash-silver-200);
 
-  --border-subtle: rgba(20, 20, 22, 0.14);
-  --border-strong: rgba(230, 57, 23, 0.42);
-  --shadow-card: 0 10px 26px rgba(20, 20, 22, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --border-subtle: rgba(245, 158, 11, 0.22);
+  --border-strong: rgba(230, 57, 23, 0.52);
+  --shadow-card: 0 14px 34px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(245, 158, 11, 0.12);
 }
 
-/* Light Warm Khaki / Retro Off-White Hero Backdrop */
+/* Solid #121212 Hero & Showcase Matched to Burger Emblem */
 .hero,
 .wrap-hero {
-  background: var(--bg-hero);
+  background: var(--burger-matte);
   background-image: none;
-  color: var(--iron-100);
+  color: var(--bun-cream-100);
   border-bottom: 1px solid var(--border-subtle);
 }
 
 .hero h1,
 .wrap-hero h1 {
-  color: var(--iron-100);
+  color: var(--bun-cream-100);
 }
 
 .hero p,
 .wrap-hero p {
-  color: var(--iron-200);
+  color: var(--ash-silver-100);
 }
 
 .hero h1 .accent,
 .wrap-hero h1 .accent {
-  color: var(--flame-100);
+  color: var(--cheddar-gold-100);
 }
 
 .site-header {
-  border-bottom: 2px solid var(--brand-primary);
+  border-bottom: 2px solid rgba(230, 57, 23, 0.55);
 }
 
+.hero-badges .badge,
 .hero-badges .badge:not(.badge-accent) {
-  background: var(--white-100);
-  border-color: rgba(230, 57, 23, 0.32);
-  color: var(--iron-100);
+  background: rgba(22, 22, 26, 0.92);
+  border-color: rgba(245, 158, 11, 0.45);
+  color: var(--bun-cream-100);
 }
 
 .brand-strip .accent,
 .brand-strip strong {
-  color: var(--flame-100);
+  color: var(--cheddar-gold-100);
 }
 
 .eyebrow,
 .section-eyebrow,
 .blog-eyebrow {
-  color: var(--flame-100);
-  border-color: rgba(230, 57, 23, 0.25);
+  color: var(--cheddar-gold-100);
+  border-color: rgba(245, 158, 11, 0.34);
 }
 
+/* Seamless #121212 Showcase Card so favicon.png Black Background Melts In */
 .hero-showcase {
-  border-color: rgba(230, 57, 23, 0.30);
-  box-shadow: 0 16px 36px rgba(20, 20, 22, 0.14);
+  background: var(--burger-matte);
+  border-color: rgba(245, 158, 11, 0.32);
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.68);
+  padding: 12px;
+}
+
+.hero-showcase img.emblem {
+  padding: 0;
+  border-radius: var(--radius-md);
 }
 
 .menu-card,
@@ -97,23 +108,116 @@
 .visit-card,
 .card,
 .dispatch-card {
-  border-top: 3px solid var(--brand-primary);
+  border-top: 3px solid var(--griddle-red-100);
+}
+
+.menu-card h3,
+.menu-category-group h3,
+.visit-card h3,
+.menu-price {
+  color: var(--cheddar-gold-100);
 }
 
 .story-monogram {
-  background: linear-gradient(135deg, var(--flame-100) 0%, var(--cheddar-200) 100%);
+  background: linear-gradient(135deg, #e63917 0%, #f59e0b 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .btn-primary {
-  box-shadow: 0 8px 20px rgba(230, 57, 23, 0.25);
+  background: var(--griddle-red-100);
+  color: #ffffff;
+  box-shadow: 0 8px 24px rgba(230, 57, 23, 0.35);
 }
 
-/* Distinct .badge-accent (Melted Cheddar pill vs. Flame Red-Orange .btn-primary) */
+.btn-primary:hover {
+  background: var(--griddle-red-200);
+  color: #ffffff;
+}
+
+.btn-outline {
+  background: transparent;
+  border-color: rgba(248, 250, 252, 0.35);
+  color: var(--bun-cream-100);
+}
+
+.btn-outline:hover {
+  border-color: var(--cheddar-gold-100);
+  color: var(--cheddar-gold-100);
+}
+
+/* Distinct .badge-accent (Tinted Cheddar-Gold Pill vs. Solid Griddle-Red .btn-primary) */
 .badge-accent,
 .hero-badges .badge.badge-accent {
-  background: #ffb81c;
-  border: 1px solid #d97706;
+  background: rgba(245, 158, 11, 0.15);
+  border: 1px solid #f59e0b;
+  color: #fbbf24;
+}
+/* ==========================================================================
+   HIGH-CONTRAST LIGHT MENU SECTION (Preserves Dark #121212 Hero Above)
+   ========================================================================== */
+#menu {
+  --bg-page: #f8f6f2;
+  --bg-header: rgba(248, 246, 242, 0.96);
+  --bg-surface: #ffffff;
+  --bg-surface-alt: #ede9e0;
+  --text-main: #141416;
+  --text-muted: #4a4a52;
+  --border-subtle: rgba(20, 20, 22, 0.14);
+  --border-strong: rgba(230, 57, 23, 0.42);
+  --shadow-card: 0 10px 26px rgba(20, 20, 22, 0.08);
+
+  background: #f8f6f2;
   color: #141416;
+  border-top: 1px solid rgba(20, 20, 22, 0.12);
+  border-bottom: 1px solid rgba(20, 20, 22, 0.12);
+}
+
+#menu .eyebrow {
+  background: #ffffff;
+  color: #e63917;
+  border-color: rgba(230, 57, 23, 0.3);
+}
+
+#menu .section-header h2,
+#menu .menu-card h4,
+#menu .menu-card .item-title {
+  color: #141416;
+}
+
+#menu .section-header h2 .accent,
+#menu .menu-card h3,
+#menu .menu-category-group h3,
+#menu .menu-price {
+  color: #e63917;
+}
+
+#menu .section-header p,
+#menu .menu-item-desc,
+#menu .menu-advisory {
+  color: #4a4a52;
+}
+
+#menu .filters {
+  background: rgba(248, 246, 242, 0.96);
+  border-bottom-color: rgba(20, 20, 22, 0.14);
+}
+
+#menu .filters button {
+  background: #ffffff;
+  color: #141416;
+  border-color: rgba(20, 20, 22, 0.18);
+}
+
+#menu .filters button:hover,
+#menu .filters button.active {
+  background: #e63917;
+  color: #ffffff;
+  border-color: #e63917;
+}
+
+#menu .menu-price,
+#menu .menu-tag {
+  background: #ede9e0;
+  border-color: rgba(230, 57, 23, 0.25);
 }
