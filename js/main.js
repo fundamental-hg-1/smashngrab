@@ -103,7 +103,7 @@ document.addEventListener("DOMContentLoaded", () => {
               <div class="upgrade-card">
                 <div class="item-top">
                   <h4>${escapeHtml(item.name)}</h4>
-                  <strong>${escapeHtml(item.price || "")}</strong>
+                  <strong class="menu-price">${escapeHtml(item.price || "")}</strong>
                 </div>
                 ${item.description ? `<p>${formatMultiline(item.description)}</p>` : ""}
               </div>
@@ -136,7 +136,7 @@ document.addEventListener("DOMContentLoaded", () => {
           <span class="category">${escapeHtml(catName)}</span>
           <div class="item-top">
             <h3>${escapeHtml(item.name)}</h3>
-            <strong>${escapeHtml(item.price || "")}</strong>
+            <strong class="menu-price">${escapeHtml(item.price || "")}</strong>
           </div>
           ${item.description ? `<p>${formatMultiline(item.description)}</p>` : ""}
         `;

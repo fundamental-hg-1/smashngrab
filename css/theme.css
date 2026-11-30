@@ -1,0 +1,119 @@
+/* ==========================================================================
+   SMASH & GRAB BURGERS — BRAND THEME & VISUAL FLARE (theme.css)
+   Palette: Retro Diner Off-White (#f8f6f2), Warm Khaki Hero (#ede9e0),
+            Griddle Red-Orange (#e63917) & Cheddar Gold (#d97706)
+   ========================================================================== */
+:root {
+  --font-display: 'Oswald', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  /* Raw Palette Reference Tokens */
+  --offwhite-100: #f8f6f2;
+  --offwhite-200: #ede9e0;
+  --white-100: #ffffff;
+  --flame-100: #e63917;
+  --flame-200: #c72d0f;
+  --cheddar-100: #f59e0b;
+  --cheddar-200: #d97706;
+  --iron-100: #141416;
+  --iron-200: #4a4a52;
+  --iron-300: #0e0e11;
+
+  /* Core Architecture Semantic Tokens */
+  --brand-primary: var(--flame-100);
+  --brand-primary-hover: var(--flame-200);
+  --brand-secondary: var(--cheddar-100);
+  --text-on-brand: #ffffff;
+
+  --bg-page: var(--offwhite-100);
+  --bg-header: rgba(248, 246, 242, 0.95);
+  --bg-hero: var(--offwhite-200);
+  --bg-surface: var(--white-100);
+  --bg-surface-alt: var(--offwhite-200);
+  --bg-footer: var(--iron-300);
+
+  --text-main: var(--iron-100);
+  --text-muted: var(--iron-200);
+  --text-footer: var(--offwhite-100);
+
+  --border-subtle: rgba(20, 20, 22, 0.14);
+  --border-strong: rgba(230, 57, 23, 0.42);
+  --shadow-card: 0 10px 26px rgba(20, 20, 22, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* Light Warm Khaki / Retro Off-White Hero Backdrop */
+.hero,
+.wrap-hero {
+  background: var(--bg-hero);
+  background-image: none;
+  color: var(--iron-100);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.hero h1,
+.wrap-hero h1 {
+  color: var(--iron-100);
+}
+
+.hero p,
+.wrap-hero p {
+  color: var(--iron-200);
+}
+
+.hero h1 .accent,
+.wrap-hero h1 .accent {
+  color: var(--flame-100);
+}
+
+.site-header {
+  border-bottom: 2px solid var(--brand-primary);
+}
+
+.hero-badges .badge:not(.badge-accent) {
+  background: var(--white-100);
+  border-color: rgba(230, 57, 23, 0.32);
+  color: var(--iron-100);
+}
+
+.brand-strip .accent,
+.brand-strip strong {
+  color: var(--flame-100);
+}
+
+.eyebrow,
+.section-eyebrow,
+.blog-eyebrow {
+  color: var(--flame-100);
+  border-color: rgba(230, 57, 23, 0.25);
+}
+
+.hero-showcase {
+  border-color: rgba(230, 57, 23, 0.30);
+  box-shadow: 0 16px 36px rgba(20, 20, 22, 0.14);
+}
+
+.menu-card,
+.menu-category-group.panel,
+.visit-card,
+.card,
+.dispatch-card {
+  border-top: 3px solid var(--brand-primary);
+}
+
+.story-monogram {
+  background: linear-gradient(135deg, var(--flame-100) 0%, var(--cheddar-200) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.btn-primary {
+  box-shadow: 0 8px 20px rgba(230, 57, 23, 0.25);
+}
+
+/* Distinct .badge-accent (Melted Cheddar pill vs. Flame Red-Orange .btn-primary) */
+.badge-accent,
+.hero-badges .badge.badge-accent {
+  background: #ffb81c;
+  border: 1px solid #d97706;
+  color: #141416;
+}

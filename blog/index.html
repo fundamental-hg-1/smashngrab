@@ -1,262 +1,392 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Blog &amp; Grand Park Event Guides | Smash &amp; Grab Burgers</title>
-  <meta name="description" content="Upcoming Droplight Grand Park Sports Campus tournament dining guides and news from Smash &amp; Grab Burgers at Westfield Collective.">
-  <link rel="canonical" href="https://smashngrab-burgers.com/blog/index.html">
-  <link rel="icon" href="../images/favicon.ico">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5ZF3VC8J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="theme-color" content="#e04419">
+  <meta name="description" content="Game-day burger guides, Droplight Grand Park tournament dispatches, and crispy griddle features from Smash &amp; Grab Burgers.">
+  <title>Local Dispatches &amp; Events | Smash &amp; Grab Burgers</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #121212;
-      --surface: #1E1E1E;
-      --accent: #D32F2F;
-      --accent-hover: #F44336;
-      --text: #FAFAFA;
-      --muted: #BDBDBD;
-      --border: #2E2E2E;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background-color: var(--bg);
-      color: var(--text);
-      font-family: 'Inter', system-ui, -apple-system, sans-serif;
-      line-height: 1.65;
-    }
-    header {
-      background-color: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 1rem 1.5rem;
-    }
-    .nav-wrap {
-      max-width: 960px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-    .brand-link {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      text-decoration: none;
-      color: var(--text);
-      font-family: 'Oswald', 'Impact', sans-serif;
-      font-size: 1.35rem;
-      font-weight: 700;
-    }
-    .brand-link img { height: 40px; border-radius: 6px; }
-    nav { display: flex; gap: 1.25rem; font-weight: 600; font-size: 0.95rem; }
-    nav a { color: var(--text); text-decoration: none; }
-    nav a:hover { color: var(--accent); }
-    main { max-width: 960px; margin: 2.5rem auto 4rem; padding: 0 1.25rem; }
-    .hero { margin-bottom: 2rem; }
-    .hero h1 {
-      font-family: 'Oswald', 'Impact', sans-serif;
-      font-size: clamp(1.85rem, 4vw, 2.6rem);
-      margin-bottom: 0.5rem;
-    }
-    .hero p { color: var(--muted); font-size: 1.05rem; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-      gap: 1.25rem;
-    }
-    .card {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.5rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-    }
-    .card-meta {
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--accent);
-    }
-    .card h2 {
-      font-family: 'Oswald', 'Impact', sans-serif;
-      font-size: 1.15rem;
-      line-height: 1.3;
-    }
-    .card h2 a { color: var(--text); text-decoration: none; }
-    .card h2 a:hover { color: var(--accent); }
-    .card p { font-size: 0.94rem; color: var(--muted); flex-grow: 1; }
-    .read-more {
-      color: var(--accent);
-      font-weight: 700;
-      text-decoration: none;
-      font-size: 0.9rem;
-    }
-    .read-more:hover { text-decoration: underline; }
-    footer {
-      text-align: center;
-      padding: 2rem 1rem;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/theme.css">
+  <link rel="stylesheet" href="../css/core.css">
+  <link rel="stylesheet" href="../css/blog.css">
+  <link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="canonical" href="https://www.smashngrab-burgers.com/blog/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Smash & Grab Burgers">
+  <meta property="og:title" content="Local Dispatches &amp; Events | Smash &amp; Grab Burgers">
+  <meta property="og:description" content="Game-day burger guides, Droplight Grand Park tournament dispatches, and crispy griddle features from Smash &amp; Grab Burgers.">
+  <meta property="og:url" content="https://www.smashngrab-burgers.com/blog/">
+  <meta property="og:image" content="https://www.smashngrab-burgers.com/images/logo.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Local Dispatches &amp; Events | Smash &amp; Grab Burgers">
+  <meta name="twitter:description" content="Game-day burger guides, Droplight Grand Park tournament dispatches, and crispy griddle features from Smash &amp; Grab Burgers.">
+  <meta name="twitter:image" content="https://www.smashngrab-burgers.com/images/logo.webp">
+  <script type="application/ld+json" id="seo-schema">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.smashngrab-burgers.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Local Dispatches &amp; Events | Smash &amp; Grab Burgers", "item": "https://www.smashngrab-burgers.com/blog/" }
+  ]
+}
+</script>
 </head>
 <body>
-  <header>
+
+  <header class="site-header">
     <div class="nav-wrap">
-      <a class="brand-link" href="../index.html">
-        <img src="../images/smashngrab_logo.webp" alt="Smash &amp; Grab Burgers Logo" onerror="this.style.display='none'">
-        <span>Smash &amp; Grab Burgers</span>
+      <a href="../index.html" class="brand" aria-label="Smash &amp; Grab Burgers Home">
+        <img src="../images/logo.webp" alt="Smash &amp; Grab Burgers">
       </a>
-      <nav>
-        <a href="../index.html">Home</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
         <a href="../index.html#menu">Menu</a>
-        <a href="index.html">Blog</a>
+        <a href="../index.html#story">Story</a>
+        <a href="../index.html#visit">Visit</a>
+        <a href="index.html" class="active">Blog</a>
       </nav>
+      <div class="nav-actions">
+        <a href="https://order.toasttab.com/online/smash-grab-westfield" target="_blank" rel="noopener noreferrer" class="btn btn-primary order-direct-link">Order Online</a>
+      </div>
     </div>
   </header>
-  <main>
-    <div class="hero">
-      <h1>Smash &amp; Grab Burgers Blog &amp; Grand Park Event Guides</h1>
-      <p>Team meal planning &amp; tournament weekend guides near Droplight Grand Park Sports Campus &bull; 750 E. 181st St., Westfield, IN 46074</p>
+
+  <main class="container">
+    <div class="filters" role="tablist" aria-label="Filter Blog Posts">
+      <button type="button" class="active" data-filter="all">All Dispatches</button>
+      <button type="button" data-filter="game-day">Game Day</button>
+      <button type="button" data-filter="events">Local Events</button>
+      <button type="button" data-filter="menu">Menu Highlights</button>
     </div>
-    <div class="grid">
-      <article class="card">
-        <div class="card-meta"><time datetime="2026-11-20">November 20, 2026</time></div>
-        <h2><a href="20261120_smashngrab-grand-park-college-showcase-nov-2026.html">WOMEN&#x27;S COLLEGE SHOWCASE SOCCER WEEKEND (NOVEMBER 20–22, 2026) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from November 20–22, 2026 for Women&#x27;s College Showcase Soccer Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome youth soccer athletes, coaches, college scouts, and traveling families.</p>
-        <a class="read-more" href="20261120_smashngrab-grand-park-college-showcase-nov-2026.html">Read Event Guide &rarr;</a>
+
+    <section class="grid" id="blog-grid">
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>November 20, 2026</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20261120_smashngrab-grand-park-college-showcase-nov-2026.html">WOMEN&#x27;S COLLEGE SHOWCASE SOCCER WEEKEND (NOVEMBER 20–22, 2026) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from November 20–22, 2026 for Women&#x27;s College Showcase Soccer Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome youth soccer athletes, coaches, college scouts, and traveling families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20261120_smashngrab-grand-park-college-showcase-nov-2026.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2026-12-04">December 4, 2026</time></div>
-        <h2><a href="20261204_smashngrab-grand-park-holiday-cup-dec-2026.html">DECEMBER TURF &amp; INDOOR HOLIDAY SOCCER WEEKEND (DECEMBER 4–6, 2026) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from December 4–6, 2026 for December Turf &amp; Indoor Holiday Soccer Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome U9–U19 boys and girls soccer teams, coaches, and families.</p>
-        <a class="read-more" href="20261204_smashngrab-grand-park-holiday-cup-dec-2026.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>December 4, 2026</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20261204_smashngrab-grand-park-holiday-cup-dec-2026.html">DECEMBER TURF &amp; INDOOR HOLIDAY SOCCER WEEKEND (DECEMBER 4–6, 2026) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from December 4–6, 2026 for December Turf &amp; Indoor Holiday Soccer Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome U9–U19 boys and girls soccer teams, coaches, and families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20261204_smashngrab-grand-park-holiday-cup-dec-2026.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2026-12-19">December 19, 2026</time></div>
-        <h2><a href="20261219_smashngrab-grand-park-winter-friendlies-dec-2026.html">PRE-HOLIDAY YOUTH SOCCER FRIENDLIES WEEKEND (DECEMBER 19–20, 2026) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from December 19–20, 2026 for Pre-Holiday Youth Soccer Friendlies Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome youth soccer players, families, and supporters.</p>
-        <a class="read-more" href="20261219_smashngrab-grand-park-winter-friendlies-dec-2026.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>December 19, 2026</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20261219_smashngrab-grand-park-winter-friendlies-dec-2026.html">PRE-HOLIDAY YOUTH SOCCER FRIENDLIES WEEKEND (DECEMBER 19–20, 2026) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from December 19–20, 2026 for Pre-Holiday Youth Soccer Friendlies Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome youth soccer players, families, and supporters.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20261219_smashngrab-grand-park-winter-friendlies-dec-2026.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2027-01-16">January 16, 2027</time></div>
-        <h2><a href="20270116_smashngrab-grand-park-indy-grand-prix-jan-2027.html">MLK WEEKEND GIRLS VOLLEYBALL TOURNAMENT (JANUARY 16–18, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from January 16–18, 2027 for MLK Weekend Girls Volleyball Tournament? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome girls junior volleyball teams, coaches, and families.</p>
-        <a class="read-more" href="20270116_smashngrab-grand-park-indy-grand-prix-jan-2027.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>January 16, 2027</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20270116_smashngrab-grand-park-indy-grand-prix-jan-2027.html">MLK WEEKEND GIRLS VOLLEYBALL TOURNAMENT (JANUARY 16–18, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from January 16–18, 2027 for MLK Weekend Girls Volleyball Tournament? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome girls junior volleyball teams, coaches, and families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20270116_smashngrab-grand-park-indy-grand-prix-jan-2027.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2027-01-30">January 30, 2027</time></div>
-        <h2><a href="20270130_smashngrab-grand-park-midwest-cup-jan-2027.html">LATE-JANUARY INDOOR VOLLEYBALL &amp; MIDWEST LACROSSE WEEKEND (JANUARY 30–31, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from January 30–31, 2027 for Late-January Indoor Volleyball &amp; Midwest Lacrosse Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome traveling volleyball squads, lacrosse players, and families.</p>
-        <a class="read-more" href="20270130_smashngrab-grand-park-midwest-cup-jan-2027.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>January 30, 2027</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20270130_smashngrab-grand-park-midwest-cup-jan-2027.html">LATE-JANUARY INDOOR VOLLEYBALL &amp; MIDWEST LACROSSE WEEKEND (JANUARY 30–31, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from January 30–31, 2027 for Late-January Indoor Volleyball &amp; Midwest Lacrosse Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome traveling volleyball squads, lacrosse players, and families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20270130_smashngrab-grand-park-midwest-cup-jan-2027.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2027-02-19">February 19, 2027</time></div>
-        <h2><a href="20270219_smashngrab-grand-park-boys-midwest-club-championship-feb-2027.html">BOYS CLUB CHAMPIONSHIP SOCCER WEEKEND (FEBRUARY 19–21, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from February 19–21, 2027 for Boys Club Championship Soccer Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome U9–U19 boys soccer clubs, coaches, and families.</p>
-        <a class="read-more" href="20270219_smashngrab-grand-park-boys-midwest-club-championship-feb-2027.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>February 19, 2027</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20270219_smashngrab-grand-park-boys-midwest-club-championship-feb-2027.html">BOYS CLUB CHAMPIONSHIP SOCCER WEEKEND (FEBRUARY 19–21, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from February 19–21, 2027 for Boys Club Championship Soccer Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome U9–U19 boys soccer clubs, coaches, and families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20270219_smashngrab-grand-park-boys-midwest-club-championship-feb-2027.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2027-02-26">February 26, 2027</time></div>
-        <h2><a href="20270226_smashngrab-grand-park-girls-midwest-club-championship-feb-2027.html">GIRLS CLUB CHAMPIONSHIP SOCCER WEEKEND (FEBRUARY 26–28, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from February 26–28, 2027 for Girls Club Championship Soccer Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome U9–U19 girls soccer clubs, coaches, and families.</p>
-        <a class="read-more" href="20270226_smashngrab-grand-park-girls-midwest-club-championship-feb-2027.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>February 26, 2027</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20270226_smashngrab-grand-park-girls-midwest-club-championship-feb-2027.html">GIRLS CLUB CHAMPIONSHIP SOCCER WEEKEND (FEBRUARY 26–28, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from February 26–28, 2027 for Girls Club Championship Soccer Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome U9–U19 girls soccer clubs, coaches, and families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20270226_smashngrab-grand-park-girls-midwest-club-championship-feb-2027.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2027-03-05">March 5, 2027</time></div>
-        <h2><a href="20270305_smashngrab-grand-park-turf-classic-full-sided-mar-2027.html">EARLY-SPRING 11V11 ALL-TURF SOCCER WEEKEND (MARCH 5–7, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from March 5–7, 2027 for Early-Spring 11v11 All-Turf Soccer Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome U13–U15 soccer teams, coaches, and families.</p>
-        <a class="read-more" href="20270305_smashngrab-grand-park-turf-classic-full-sided-mar-2027.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>March 5, 2027</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20270305_smashngrab-grand-park-turf-classic-full-sided-mar-2027.html">EARLY-SPRING 11V11 ALL-TURF SOCCER WEEKEND (MARCH 5–7, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from March 5–7, 2027 for Early-Spring 11v11 All-Turf Soccer Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome U13–U15 soccer teams, coaches, and families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20270305_smashngrab-grand-park-turf-classic-full-sided-mar-2027.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2027-03-12">March 12, 2027</time></div>
-        <h2><a href="20270312_smashngrab-grand-park-turf-classic-small-sided-mar-2027.html">SPRING SMALL-SIDED ALL-TURF SOCCER WEEKEND (MARCH 12–14, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from March 12–14, 2027 for Spring Small-Sided All-Turf Soccer Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome U9–U12 youth soccer teams and families.</p>
-        <a class="read-more" href="20270312_smashngrab-grand-park-turf-classic-small-sided-mar-2027.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>March 12, 2027</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20270312_smashngrab-grand-park-turf-classic-small-sided-mar-2027.html">SPRING SMALL-SIDED ALL-TURF SOCCER WEEKEND (MARCH 12–14, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from March 12–14, 2027 for Spring Small-Sided All-Turf Soccer Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome U9–U12 youth soccer teams and families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20270312_smashngrab-grand-park-turf-classic-small-sided-mar-2027.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2027-04-02">April 2, 2027</time></div>
-        <h2><a href="20270402_smashngrab-grand-park-midwest-turf-challenge-apr-2027.html">EARLY-APRIL YOUTH CLUB SOCCER WEEKEND (APRIL 2–4, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from April 2–4, 2027 for Early-April Youth Club Soccer Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome U9–U19 boys and girls soccer teams and families.</p>
-        <a class="read-more" href="20270402_smashngrab-grand-park-midwest-turf-challenge-apr-2027.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>April 2, 2027</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20270402_smashngrab-grand-park-midwest-turf-challenge-apr-2027.html">EARLY-APRIL YOUTH CLUB SOCCER WEEKEND (APRIL 2–4, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from April 2–4, 2027 for Early-April Youth Club Soccer Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome U9–U19 boys and girls soccer teams and families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20270402_smashngrab-grand-park-midwest-turf-challenge-apr-2027.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2027-04-09">April 9, 2027</time></div>
-        <h2><a href="20270409_smashngrab-grand-park-spring-baseball-showdown-apr-2027.html">SPRING 220-TEAM YOUTH BASEBALL WEEKEND (APRIL 9–11, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from April 9–11, 2027 for Spring 220-Team Youth Baseball Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome 7U–14U youth baseball teams, coaches, and families.</p>
-        <a class="read-more" href="20270409_smashngrab-grand-park-spring-baseball-showdown-apr-2027.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>April 9, 2027</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20270409_smashngrab-grand-park-spring-baseball-showdown-apr-2027.html">SPRING 220-TEAM YOUTH BASEBALL WEEKEND (APRIL 9–11, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from April 9–11, 2027 for Spring 220-Team Youth Baseball Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome 7U–14U youth baseball teams, coaches, and families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20270409_smashngrab-grand-park-spring-baseball-showdown-apr-2027.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2027-04-16">April 16, 2027</time></div>
-        <h2><a href="20270416_smashngrab-grand-park-mens-crossroads-showcase-apr-2027.html">MEN&#x27;S COLLEGE SHOWCASE SOCCER WEEKEND (APRIL 16–18, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from April 16–18, 2027 for Men&#x27;s College Showcase Soccer Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome high school boys soccer athletes, scouts, and families.</p>
-        <a class="read-more" href="20270416_smashngrab-grand-park-mens-crossroads-showcase-apr-2027.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>April 16, 2027</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20270416_smashngrab-grand-park-mens-crossroads-showcase-apr-2027.html">MEN&#x27;S COLLEGE SHOWCASE SOCCER WEEKEND (APRIL 16–18, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from April 16–18, 2027 for Men&#x27;s College Showcase Soccer Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome high school boys soccer athletes, scouts, and families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20270416_smashngrab-grand-park-mens-crossroads-showcase-apr-2027.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2027-04-23">April 23, 2027</time></div>
-        <h2><a href="20270423_smashngrab-grand-park-womens-crossroads-showcase-apr-2027.html">LATE-APRIL WOMEN&#x27;S COLLEGE SHOWCASE &amp; SPRING FASTPITCH WEEKEND (APRIL 23–25, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from April 23–25, 2027 for Late-April Women&#x27;s College Showcase &amp; Spring Fastpitch Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome women&#x27;s showcase soccer teams, fastpitch softball squads, and families.</p>
-        <a class="read-more" href="20270423_smashngrab-grand-park-womens-crossroads-showcase-apr-2027.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>April 23, 2027</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20270423_smashngrab-grand-park-womens-crossroads-showcase-apr-2027.html">LATE-APRIL WOMEN&#x27;S COLLEGE SHOWCASE &amp; SPRING FASTPITCH WEEKEND (APRIL 23–25, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from April 23–25, 2027 for Late-April Women&#x27;s College Showcase &amp; Spring Fastpitch Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome women&#x27;s showcase soccer teams, fastpitch softball squads, and families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20270423_smashngrab-grand-park-womens-crossroads-showcase-apr-2027.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2027-04-30">April 30, 2027</time></div>
-        <h2><a href="20270430_smashngrab-grand-park-indy-super-select-baseball-apr-2027.html">EARLY-MAY YOUTH &amp; TRAVEL BASEBALL WEEKEND (APRIL 30 – MAY 2, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from April 30 – May 2, 2027 for Early-May Youth &amp; Travel Baseball Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome travel baseball players, coaches, and families.</p>
-        <a class="read-more" href="20270430_smashngrab-grand-park-indy-super-select-baseball-apr-2027.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>April 30, 2027</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20270430_smashngrab-grand-park-indy-super-select-baseball-apr-2027.html">EARLY-MAY YOUTH &amp; TRAVEL BASEBALL WEEKEND (APRIL 30 – MAY 2, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from April 30 – May 2, 2027 for Early-May Youth &amp; Travel Baseball Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome travel baseball players, coaches, and families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20270430_smashngrab-grand-park-indy-super-select-baseball-apr-2027.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2027-05-28">May 28, 2027</time></div>
-        <h2><a href="20270528_smashngrab-grand-park-indy-freedom-classic-may-2027.html">MEMORIAL DAY WEEKEND YOUTH BASEBALL KICKOFF (MAY 28–30, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from May 28–30, 2027 for Memorial Day Weekend Youth Baseball Kickoff? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome 250+ youth baseball teams (7U–17U) and traveling families.</p>
-        <a class="read-more" href="20270528_smashngrab-grand-park-indy-freedom-classic-may-2027.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>May 28, 2027</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20270528_smashngrab-grand-park-indy-freedom-classic-may-2027.html">MEMORIAL DAY WEEKEND YOUTH BASEBALL KICKOFF (MAY 28–30, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from May 28–30, 2027 for Memorial Day Weekend Youth Baseball Kickoff? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome 250+ youth baseball teams (7U–17U) and traveling families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20270528_smashngrab-grand-park-indy-freedom-classic-may-2027.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2027-06-10">June 10, 2027</time></div>
-        <h2><a href="20270610_smashngrab-grand-park-indy-world-series-june-2027.html">MID-JUNE YOUTH BASEBALL &amp; MIDWEST LACROSSE WEEKEND (JUNE 10–13, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from June 10–13, 2027 for Mid-June Youth Baseball &amp; Midwest Lacrosse Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome 7U–12U baseball teams, boys lacrosse squads, and families.</p>
-        <a class="read-more" href="20270610_smashngrab-grand-park-indy-world-series-june-2027.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>June 10, 2027</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20270610_smashngrab-grand-park-indy-world-series-june-2027.html">MID-JUNE YOUTH BASEBALL &amp; MIDWEST LACROSSE WEEKEND (JUNE 10–13, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from June 10–13, 2027 for Mid-June Youth Baseball &amp; Midwest Lacrosse Weekend? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome 7U–12U baseball teams, boys lacrosse squads, and families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20270610_smashngrab-grand-park-indy-world-series-june-2027.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2027-06-14">June 14, 2027</time></div>
-        <h2><a href="20270614_smashngrab-grand-park-national-wrestling-prospect-baseball-june-2027.html">NATIONAL WOMEN&#x27;S WRESTLING DUALS &amp; SUMMER BASEBALL WEEK (JUNE 14–21, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from June 14–21, 2027 for National Women&#x27;s Wrestling Duals &amp; Summer Baseball Week? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome national wrestling athletes, 8U–17U baseball teams, scouts, and families.</p>
-        <a class="read-more" href="20270614_smashngrab-grand-park-national-wrestling-prospect-baseball-june-2027.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>June 14, 2027</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20270614_smashngrab-grand-park-national-wrestling-prospect-baseball-june-2027.html">NATIONAL WOMEN&#x27;S WRESTLING DUALS &amp; SUMMER BASEBALL WEEK (JUNE 14–21, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from June 14–21, 2027 for National Women&#x27;s Wrestling Duals &amp; Summer Baseball Week? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome national wrestling athletes, 8U–17U baseball teams, scouts, and families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20270614_smashngrab-grand-park-national-wrestling-prospect-baseball-june-2027.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2027-07-01">July 1, 2027</time></div>
-        <h2><a href="20270701_smashngrab-grand-park-amateur-baseball-july-2027.html">JULY AMATEUR BASEBALL CHAMPIONSHIPS &amp; YOUTH WORLD SERIES (JULY 1–12, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from July 1–12, 2027 for July Amateur Baseball Championships &amp; Youth World Series? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome 15U/17U showcase baseball teams, 7U–12U squads, and families.</p>
-        <a class="read-more" href="20270701_smashngrab-grand-park-amateur-baseball-july-2027.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>July 1, 2027</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20270701_smashngrab-grand-park-amateur-baseball-july-2027.html">JULY AMATEUR BASEBALL CHAMPIONSHIPS &amp; YOUTH WORLD SERIES (JULY 1–12, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from July 1–12, 2027 for July Amateur Baseball Championships &amp; Youth World Series? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome 15U/17U showcase baseball teams, 7U–12U squads, and families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20270701_smashngrab-grand-park-amateur-baseball-july-2027.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2027-07-12">July 12, 2027</time></div>
-        <h2><a href="20270712_smashngrab-grand-park-fastpitch-lacrosse-grand-prix-july-2027.html">MID-JULY FASTPITCH CHAMPIONSHIP SERIES, 16U BASEBALL &amp; BOYS LACROSSE (JULY 12–25, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from July 12–25, 2027 for Mid-July Fastpitch Championship Series, 16U Baseball &amp; Boys Lacrosse? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome 10U–18U fastpitch softball teams, 16U baseball clubs, boys lacrosse teams, and families.</p>
-        <a class="read-more" href="20270712_smashngrab-grand-park-fastpitch-lacrosse-grand-prix-july-2027.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>July 12, 2027</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20270712_smashngrab-grand-park-fastpitch-lacrosse-grand-prix-july-2027.html">MID-JULY FASTPITCH CHAMPIONSHIP SERIES, 16U BASEBALL &amp; BOYS LACROSSE (JULY 12–25, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from July 12–25, 2027 for Mid-July Fastpitch Championship Series, 16U Baseball &amp; Boys Lacrosse? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome 10U–18U fastpitch softball teams, 16U baseball clubs, boys lacrosse teams, and families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20270712_smashngrab-grand-park-fastpitch-lacrosse-grand-prix-july-2027.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2027-08-11">August 11, 2027</time></div>
-        <h2><a href="20270811_smashngrab-grand-park-usa-archery-nationals-aug-2027.html">NATIONAL TARGET ARCHERY CHAMPIONSHIPS &amp; U.S. OPEN WEEK (AUGUST 11–15, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from August 11–15, 2027 for National Target Archery Championships &amp; U.S. Open Week? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome competitive archers, coaches, spectators, and visiting families.</p>
-        <a class="read-more" href="20270811_smashngrab-grand-park-usa-archery-nationals-aug-2027.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>August 11, 2027</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20270811_smashngrab-grand-park-usa-archery-nationals-aug-2027.html">NATIONAL TARGET ARCHERY CHAMPIONSHIPS &amp; U.S. OPEN WEEK (AUGUST 11–15, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from August 11–15, 2027 for National Target Archery Championships &amp; U.S. Open Week? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome competitive archers, coaches, spectators, and visiting families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20270811_smashngrab-grand-park-usa-archery-nationals-aug-2027.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-      <article class="card">
-        <div class="card-meta"><time datetime="2027-09-04">September 4, 2027</time></div>
-        <h2><a href="20270904_smashngrab-grand-park-labor-day-soccer-cup-sep-2027.html">LABOR DAY WEEKEND YOUTH SOCCER TOURNAMENT (SEPTEMBER 4–5, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
-        <p>Heading to Westfield from September 4–5, 2027 for Labor Day Weekend Youth Soccer Tournament? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome U9–U15 youth soccer teams, coaches, and families.</p>
-        <a class="read-more" href="20270904_smashngrab-grand-park-labor-day-soccer-cup-sep-2027.html">Read Event Guide &rarr;</a>
+      <article class="card" data-topic="events">
+        <div>
+          <div class="card-meta">
+            <span>September 4, 2027</span>
+            <span class="pill">EVENTS</span>
+          </div>
+          <h2><a href="20270904_smashngrab-grand-park-labor-day-soccer-cup-sep-2027.html">LABOR DAY WEEKEND YOUTH SOCCER TOURNAMENT (SEPTEMBER 4–5, 2027) — FUEL UP AT SMASH &amp; GRAB BURGERS</a></h2>
+          <p>Heading to Westfield from September 4–5, 2027 for Labor Day Weekend Youth Soccer Tournament? Just minutes from the fields at Droplight Grand Park Sports Campus, Smash &amp; Grab Burgers at Westfield Collective (750 E. 181st St.) is ready to welcome U9–U15 youth soccer teams, coaches, and families.</p>
+        </div>
+        <div class="dispatch-card-footer">
+          <a href="20270904_smashngrab-grand-park-labor-day-soccer-cup-sep-2027.html" class="read-more">Read Dispatch &rarr;</a>
+        </div>
       </article>
-    </div>
+    </section>
   </main>
-  <footer>
-    <p>&copy; Smash &amp; Grab Burgers &bull; 750 E. 181st St., Westfield, IN 46074 &bull; <a href="../index.html" style="color:inherit;">smashngrab-burgers.com</a></p>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Smash &amp; Grab Burgers</h4>
+          <p>Westfield Collective &bull; 750 E 181st St, Westfield, IN 46074</p>
+          <p><a href="tel:+13176485424">(317) 648-5424</a></p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html#menu">Full Menu</a></li>
+            <li><a href="../index.html#story">Our Story</a></li>
+            <li><a href="../index.html#visit">Location &amp; Hours</a></li>
+            <li><a href="index.html">Local Blog &amp; Events</a></li>
+            <li><a href="https://order.toasttab.com/online/smash-grab-westfield" target="_blank" rel="noopener noreferrer" class="order-direct-link">Order Online</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Sister Concepts</h4>
+          <ul class="footer-links">
+            <li><a href="https://pisocietypizza.com" target="_blank" rel="noopener noreferrer">PI Society Pizza (Westfield, IN)</a></li>
+            <li><a href="https://taco-heist.com" target="_blank" rel="noopener noreferrer">Taco Heist (Westfield, IN)</a></li>
+            <li><a href="https://bowloutrn.com" target="_blank" rel="noopener noreferrer">Bowl Out Rice &amp; Noodles (Liberty Twp, OH)</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Fundamental Hospitality</h4>
+          <p>Chef-driven fast-casual concepts built for game days, tournaments, and neighborhood dining.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Smash &amp; Grab Burgers &bull; Fundamental Hospitality Group. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="../privacy.html">Privacy Policy</a>
+          <a href="../terms.html">Terms of Service</a>
+        </div>
+      </div>
+    </div>
   </footer>
+
+  <script src="../js/site-config.js"></script>
+  <script src="../js/core.js"></script>
 </body>
 </html>
